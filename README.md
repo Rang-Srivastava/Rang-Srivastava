@@ -46,6 +46,6 @@
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/rang-srivastava-23bb3327a/
 - GitHub: Add your GitHub URL
--
+
