@@ -30,6 +30,8 @@
 - Resume Analyzer
 - Heart Disease Prediction
 - AI Agent
+- Banking MCP suite
+- Multithreaded HTTP server
 
 ## 💼 Experience
 
