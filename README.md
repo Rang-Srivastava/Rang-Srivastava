@@ -1,51 +1,71 @@
-# Hi, I'm Rang Srivastava 👋
+# Rang Srivastava
 
-### AI/ML Developer | GenAI Enthusiast | Full Stack Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Backend+%26+Software+Engineering;Building+Practical+AI-Powered+Solutions;Learning+DSA+with+Java" alt="Typing SVG" />
+</p>
 
-🎓 B.Tech in Artificial Intelligence & Machine Learning
+<p align="center">
+  B.Tech in Artificial Intelligence & Machine Learning
+</p>
 
-💻 Passionate about building intelligent applications and solving real-world problems.
+<p align="center">
+  Interested in building practical applications using AI, backend engineering, and software development.
+</p>
 
-🌱 Currently exploring Generative AI, Backend Development and DSA.
+---
 
-## 🛠️ Technical Skills
+## About Me
 
-**Languages:** Java, Python, JavaScript, C++, SQL
+- Exploring AI/ML and Generative AI.
+- Building backend applications and AI-powered projects.
+- Practicing Data Structures & Algorithms using Java.
+- Interested in solving real-world engineering problems.
 
-**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS
+## Tech Stack
 
-**Backend:** Node.js, Express.js, FastAPI, REST APIs, JWT
+**Languages**
 
-**Databases:** MongoDB, MySQL, Redis
+Python · Java · JavaScript
 
-**AI/ML & GenAI:** Machine Learning, LangChain, LangGraph, RAG, LLMs, NLP, Prompt Engineering
+**AI & Machine Learning**
 
-**Tools:** Git, GitHub, Postman, GitHub Actions, Cursor, Claude, GitHub Copilot
+Machine Learning · LLMs · Generative AI · RAG
 
-**Core Concepts:** DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design
+**Backend & Development**
 
-## 🚀 Projects
+FastAPI · REST APIs · Git · GitHub
 
-- Smart Resume Screening System
-- Resume Analyzer
-- Heart Disease Prediction
-- AI Agent
-- Banking MCP suite
-- Multithreaded HTTP server
+## Featured Projects
 
-## 💼 Experience
+### 1. Multithreaded HTTP Server
+A Python-based HTTP server exploring multithreading and concurrent request handling.
 
-**AI/ML Intern – Nickelfox Technologies**
+[View Repository](https://github.com/Rang-Srivastava/multithreaded-http-server-using-python)
 
-## 🏆 Achievements
+### 2. Resume Analyzer
+An AI-powered application focused on resume parsing and job-description matching.
 
-- SIH Internal Round Winner
-- TechQuiz – 1st Position
-- GDG VibeCoding Hackathon – 2nd Position
-- Neurokarma Hackathon – 2nd Position
+### 3. AI Projects
+Exploring practical applications of LLMs, AI agents, and automation.
 
-## 🤝 Connect With Me
+---
 
-- LinkedIn: https://www.linkedin.com/in/rang-srivastava-23bb3327a/
-- GitHub: Add your GitHub URL
+## GitHub Statistics
 
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Rang-Srivastava&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rang-Srivastava&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+</p>
+
+---
+
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Rang-Srivastava">GitHub</a> •
+  <a href="https://www.linkedin.com/in/rang-srivastava-23bb3327a/">LinkedIn</a>
+</p>
+
+<p align="center">
+  <i>Building. Learning. Improving.</i>
+</p>
