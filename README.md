@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Rang Srivastava 👋
 
-<!--
-**Rang-Srivastava/Rang-Srivastava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Developer | GenAI Enthusiast | Full Stack Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech in Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about building intelligent applications and solving real-world problems.
+
+🌱 Currently exploring Generative AI, Backend Development and DSA.
+
+## 🛠️ Technical Skills
+
+**Languages:** Java, Python, JavaScript, C++, SQL
+
+**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS
+
+**Backend:** Node.js, Express.js, FastAPI, REST APIs, JWT
+
+**Databases:** MongoDB, MySQL, Redis
+
+**AI/ML & GenAI:** Machine Learning, LangChain, LangGraph, RAG, LLMs, NLP, Prompt Engineering
+
+**Tools:** Git, GitHub, Postman, GitHub Actions, Cursor, Claude, GitHub Copilot
+
+**Core Concepts:** DSA, OOP, DBMS, Operating Systems, Computer Networks, System Design
+
+## 🚀 Projects
+
+- Smart Resume Screening System
+- Resume Analyzer
+- Heart Disease Prediction
+- AI Agent
+
+## 💼 Experience
+
+**AI/ML Intern – Nickelfox Technologies**
+
+## 🏆 Achievements
+
+- SIH Internal Round Winner
+- TechQuiz – 1st Position
+- GDG VibeCoding Hackathon – 2nd Position
+- Neurokarma Hackathon – 2nd Position
+
+## 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn URL
+- GitHub: Add your GitHub URL
+-
