@@ -1,65 +1,129 @@
-# Rang Srivastava
+# Hi, I'm Rang Srivastava 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Backend+%26+Software+Engineering;Building+Practical+AI-Powered+Solutions;Learning+DSA+with+Java" alt="Typing SVG" />
+  <img src="assets/name-banner.svg" width="100%" alt="Rang Srivastava" />
 </p>
 
 <p align="center">
-  B.Tech in Artificial Intelligence & Machine Learning
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=808080&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Generative+AI+Enthusiast;Backend+Development;Building+AI-Powered+Applications;Exploring+Forward+Deployed+Engineering" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  Interested in building practical applications using AI, backend engineering, and software development.
+  <a href="https://github.com/Rang-Srivastava">
+    <img src="https://img.shields.io/badge/GitHub-Rang--Srivastava-181717?style=flat&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/rang-srivastava-23bb3327a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" />
+  </a>
 </p>
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-- Exploring AI/ML and Generative AI.
-- Building backend applications and AI-powered projects.
-- Practicing Data Structures & Algorithms using Java.
-- Interested in solving real-world engineering problems.
+I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning, passionate about building intelligent applications and solving real-world engineering problems.
 
-## Tech Stack
+I enjoy working at the intersection of AI, backend development, and software engineering.
 
-**Languages**
+- 🤖 Exploring Generative AI, LLMs, RAG, and AI Agents.
+- 💻 Building AI-powered applications and backend systems.
+- 🧠 Practicing Data Structures & Algorithms using Java.
+- ⚙️ Interested in APIs, system design, and scalable applications.
+- 🚀 Aspiring Forward Deployed Engineer.
 
-Python · Java · JavaScript
+---
+
+## 💼 Experience
+
+### AI Intern | Nickelfox Technologies
+
+Gained industry exposure in Artificial Intelligence and explored practical applications of AI/ML in a professional work environment.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+`Python` `Java` `C++` `JavaScript` `SQL`
 
 **AI & Machine Learning**
 
-Machine Learning · LLMs · Generative AI · RAG
+`Machine Learning` `NLP` `Generative AI` `LLMs`
 
-**Backend & Development**
+**GenAI & AI Engineering**
 
-FastAPI · REST APIs · Git · GitHub
+`LangChain` `LangGraph` `RAG` `MCP` `AI Agents` `Prompt Engineering`
 
-## Featured Projects
+**Backend Development**
 
-### 1. Multithreaded HTTP Server
-A Python-based HTTP server exploring multithreading and concurrent request handling.
+`FastAPI` `REST APIs` `Node.js`
 
-[View Repository](https://github.com/Rang-Srivastava/multithreaded-http-server-using-python)
+**Frontend Development**
 
-### 2. Resume Analyzer
-An AI-powered application focused on resume parsing and job-description matching.
+`React.js` `Next.js` `HTML` `CSS`
 
-### 3. AI Projects
-Exploring practical applications of LLMs, AI agents, and automation.
+**Tools & Technologies**
+
+`Git` `GitHub` `VS Code` `Postman` `Groq API` `Pydantic`
 
 ---
 
-## GitHub Statistics
+## 🚀 Featured Projects
+
+### 1. Multithreaded HTTP Server
+
+A Python-based HTTP server exploring multithreading, concurrent request handling, and server-side programming.
+
+[View Repository →](https://github.com/Rang-Srivastava/multithreaded-http-server-using-python)
+
+### 2. AI-Powered Resume Analyzer
+
+An AI-powered application that parses resumes and evaluates their relevance against job descriptions.
+
+**Technologies:** Python, Groq API, Pydantic, PDF/DOCX Parsing.
+
+### 3. AI Banking Customer Support Assistant
+
+An AI-powered banking support project focused on conversational assistance and intelligent customer interactions.
+
+### 4. Banking MCP Suite
+
+Exploring Model Context Protocol (MCP), tool integration, and AI-powered banking workflows.
+
+### 5. AI Agent Projects
+
+Experimenting with LLM-powered agents, function calling, tool integration, and automation.
+
+---
+
+## 📚 Currently Learning
+
+- Data Structures & Algorithms with Java.
+- Advanced Backend Development.
+- AI Agents and MCP integrations.
+- System Design and scalable applications.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Rang-Srivastava&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rang-Srivastava&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Rang-Srivastava&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Statistics" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rang-Srivastava&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages" />
 </p>
 
 ---
 
-## Connect With Me
+## 🐍 My Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rang-Srivastava/Rang-Srivastava/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+</p>
+
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Rang-Srivastava">GitHub</a> •
@@ -67,5 +131,5 @@ Exploring practical applications of LLMs, AI agents, and automation.
 </p>
 
 <p align="center">
-  <i>Building. Learning. Improving.</i>
+  <i>Learn. Build. Experiment. Repeat.</i>
 </p>
